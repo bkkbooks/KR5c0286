@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0286/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0286/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 魏伯陽七返丹砂訣
+  date: '2015-08-29 00:55:34.897554'
+  source:
+    repository: kanripo
+    path: KR5c0286
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0286_000-ZTDZ.yaml, hash: 'sha256:69566e520fd79fc95da924dabc612287f9346e6c4071b1ec2735d98e54c97e44'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0286_000-ZTDZ.markers.yaml, hash: 'sha256:8e88dfeb99355d09b81c8fbd7939d9b68ed498182e51a86521dea1a73fde1fca'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0286_SJB_000-190008b
+    span:
+    - body
+    - 0
+    - 1323
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f3fe344d32a9e2fb560f5e2abb289728226ed14a02a151f2c4cf860f7670007d
